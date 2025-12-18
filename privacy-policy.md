@@ -1,7 +1,3 @@
----
-permalink: /privacy-policy/
----
-
 # Privacy Policy / Política de Privacidad
 
 **Last updated:** 2025-12-18  
